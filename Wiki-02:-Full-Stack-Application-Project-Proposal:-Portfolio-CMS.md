@@ -1,0 +1,19 @@
+I would like to create a portfolio CMS that allows users to create their own portfolios, allowing users to create, delete and/or update their data. 
+
+MVP will satisfy the following requirements:
+Back End
+* it will include at least 2 models/mongoose schemas with full CRUD
+* it will be implemented with traditional Express RESTFUL API
+
+Front End
+* State management will be implemented using Redux
+* Components will be implemented using state
+* Front end will allow full CRUD on the models created in the back-end
+
+Full-Stack
+* the system will support User Authentication/Authorization
+* users will be able to log in/log out and get access to the models they own
+
+Stretch goals:
+* styling/animation
+* 3 project cards working
