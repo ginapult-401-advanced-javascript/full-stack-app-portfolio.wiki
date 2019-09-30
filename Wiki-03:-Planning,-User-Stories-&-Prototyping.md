@@ -15,3 +15,6 @@
 5. As a user, I want to add project titles, the problems the applications are solving and the tools the applications were built with.
 6. As a user, I want to highlight my experience.
 7. As a user, I want to highlight my strengths and experience with technological tools.
+
+## Prototypes
+![prototypes](https://github.com/ginapult-401-advanced-javascript/full-stack-app-portfolio/blob/master/assets/full-stack-app-portfolio-prototypes.png?raw=true)
