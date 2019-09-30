@@ -1,4 +1,4 @@
-I would like to create a portfolio CMS that allows users to create their own portfolios, allowing users to create, delete and/or update their data. 
+I would like to create a portfolio CMS that allows users to create their own portfolios, gives users access to create, delete and/or update their data. 
 
 MVP will satisfy the following requirements:
 Back End
