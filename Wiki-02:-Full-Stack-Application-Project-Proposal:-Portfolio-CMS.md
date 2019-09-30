@@ -13,6 +13,7 @@ Front End
 Full-Stack
 * the system will support User Authentication/Authorization
 * users will be able to log in/log out and get access to the models they own
+![Full-Stack Project Proposal Sketch](https://github.com/ginapult-401-advanced-javascript/full-stack-app-portfolio/blob/master/assets/project-proposal.jpg)
 
 Stretch goals:
 * styling/animation
