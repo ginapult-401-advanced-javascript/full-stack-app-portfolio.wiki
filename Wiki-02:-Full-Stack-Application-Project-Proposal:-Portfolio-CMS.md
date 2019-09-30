@@ -13,6 +13,8 @@ Create a portfolio content management system that allows users to create their o
 ## Full-Stack
 * the system will support User Authentication/Authorization
 * users will be able to log in/log out and get access to the models they own
+
+## Initial Sketch
 ![Full-Stack Project Proposal Sketch](https://github.com/ginapult-401-advanced-javascript/full-stack-app-portfolio/blob/master/assets/project-proposal.jpg)
 
 # Stretch goals:
