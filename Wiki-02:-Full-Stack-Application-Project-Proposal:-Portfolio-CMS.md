@@ -20,3 +20,10 @@ Create a portfolio content management system that allows users to create their o
 # Stretch goals:
 * styling/animation
 * 3 project cards working
+
+# Instructor feedback:
+This looks great. Here are my specific milestones to focus on:
+
+1. At least one model should be a "User" model and you can decide how many other models you need for your portfolio data.
+2. There should be a View for Auth - this could be hidden if portfolio data is present but should be present somewhere in the App.
+3. Portfolio data needs to be displayed in a sensible way - this will be left up mostly to your interpretation, but if data exists in the database, it should be displayed in a portfolio style view.
