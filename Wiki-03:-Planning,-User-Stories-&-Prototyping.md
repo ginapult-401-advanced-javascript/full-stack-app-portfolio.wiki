@@ -16,5 +16,9 @@
 6. As a user, I want to highlight my experience.
 7. As a user, I want to highlight my strengths and experience with technological tools.
 
+### Visitors viewing projects
+1. As a visitor, I want to see the user's portfolio projects in a simple and beautiful way.
+2. As a visitor, I want to be able to access the user's deployed sites and repos for said projects.
+
 ## Prototypes
 ![prototypes](https://github.com/ginapult-401-advanced-javascript/full-stack-app-portfolio/blob/master/assets/full-stack-app-portfolio-prototypes.png?raw=true)
